@@ -1,4 +1,5 @@
 Welcome to KarBcity!  
+====================================
 Hello!  
   
 Team members:  
@@ -14,8 +15,8 @@ Java
   
 Links:  
 =====================================
-*[김지원] kl529@github.io
-*[김혜빈] kimhyebeen@github.io 
-*[이승현] tcity765@github.io
+*[김지원] kl529@github.io  
+*[김혜빈] kimhyebeen@github.io   
+*[이승현] tcity765@github.io  
 
 
