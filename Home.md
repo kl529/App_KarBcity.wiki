@@ -63,7 +63,7 @@ Screenshots
 ====================================
 #### - Loading_screens
 #### - Screen_running_1
-#### - Screen_running_2
+#### - Screen_running_2  
 <img src="https://github.com/kl529/KarBcity/blob/master/KakaoTalk_20161214_155928025.png" width="200" height="350" />
 <img src="https://github.com/kl529/KarBcity/blob/master/KakaoTalk_20161214_155928437.png" width="200" height="350" />
 <img src="https://github.com/kl529/KarBcity/blob/master/KakaoTalk_20161217_192648018.png" width="200" height="350" />
