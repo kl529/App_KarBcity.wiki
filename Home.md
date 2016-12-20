@@ -30,11 +30,11 @@ Description
     * The panel that shows "today" will be highlighted in a different color.
 ## 2. Goals
     - [x] We focused on making sure that people using this calendar would    
-    be able to easily check today's dates and stay organized.
+          be able to easily check today's dates and stay organized.
     - [ ] Make and account book feature, so that users can keep track of money    
-    not only for that day, but for that month.
+          not only for that day, but for that month.
     - [ ] Work on graphics, design to the level of applications in app stores 
-    today.
+          today.
     - [ ] Recieve feedback and fix anything we need to fix
 
 Background
@@ -59,6 +59,15 @@ Programming language:
 * Java programs can be transferred over world wide web (e.g applets)
 * Java encourages error-free programming by being strictly typed and performing run-time checks.
   
+Screenshots
+====================================
+#### - Loading_screens
+#### - Screen_running_1
+#### - Screen_running_2
+<img src="https://github.com/kl529/KarBcity/blob/master/KakaoTalk_20161214_155928025.png" width="200" height="350" />
+<img src="https://github.com/kl529/KarBcity/blob/master/KakaoTalk_20161214_155928437.png" width="200" height="350" />
+<img src="https://github.com/kl529/KarBcity/blob/master/KakaoTalk_20161217_192648018.png" width="200" height="350" />
+
 Plans
 =====================================
 (December 21 ~):
