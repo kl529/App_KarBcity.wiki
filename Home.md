@@ -7,23 +7,22 @@ Team members:
 김지원: 한양대 에리카 컴퓨터공학과 16학번  
 김혜빈: 한양대 에리카 컴퓨터공학과 16학번  
 이승현: 한양대 에리카 컴퓨터공학과 16학번  
-  
+
+Links:  
+=====================================
+*[김지원] (kl529@github.io)  
+*[김혜빈] (kimhyebeen@github.io)   
+*[이승현] (tcity765@github.io)  
   
 Programming language:  
 =====================================
-Java  
+### Java  
 * Java programs can be run on any platform.
 * Java programming is object-oriented programming language.
 * Java is not tied to a specific machine or operating system architecture.
 * Java programs can be transferred over world wide web (e.g applets)
 * Java encourages error-free programming by being strictly typed and performing run-time checks.
   
-Links:  
-=====================================
-*[김지원] (kl529@github.io)  
-*[김혜빈] (kimhyebeen@github.io)   
-*[이승현] (tcity765@github.io)  
-
 Plans
 =====================================
 Our plans for this week (November 16 ~ November 23):
@@ -38,5 +37,4 @@ Things to do this week:
 3. Make sure we can check progress directly on our phones
 
 Days we can meet: Thursday, November 17th; Monday, November 21st;    
-
 
