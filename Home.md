@@ -1,5 +1,6 @@
+**********************
 Welcome to KarBcity!  
-====================================
+**********************
 Team_11 
   
 Team members:  
@@ -42,6 +43,13 @@ For this Android application school project,
 we used Java which is widely used by people all around the world for creating applications  
 (We are taking a Java course this semester).
   
+Licence
+=====================================
+####[GPL-3.0]
+####For a detailed description of the GPL-3.0 :  (https://www.gnu.org/licenses/gpl-3.0.fr.html)  
+GPL-3.0 is the most widely used license by Opensource softwares today.  
+It is stricter than most licenses.  
+
 Programming language:  
 =====================================
 ## Java  
