@@ -16,7 +16,7 @@ Links:
   
 Programming language:  
 =====================================
-### Java  
+## Java  
 * Java programs can be run on any platform.
 * Java programming is object-oriented programming language.
 * Java is not tied to a specific machine or operating system architecture.
@@ -25,15 +25,8 @@ Programming language:
   
 Plans
 =====================================
-Our plans for this week (November 16 ~ November 23):
+(December 21 ~):
 
-First, we finalized the topic of our subject. The main purpose of our subject is to create an app that
-makes planning and organizing more convenient. The app consists of a calendar which shows how much money
-you spent that day.
-
-Things to do this week:  
-1. Retrieve a calendar from Github and combine it with the basic frame that we made earlier  
-2. Add color to the calendar  
-3. Make sure we can check progress directly on our phones
-
-Days we can meet: Thursday, November 17th; Monday, November 21st;    
+We will add features such as leaving income and expense records,  
+and displaying the amount of money spent per month.  
+And we plan to work on the design as well.   
