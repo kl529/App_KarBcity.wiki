@@ -1,6 +1,6 @@
 Welcome to KarBcity!  
 ====================================
-Hello!  
+Team_11 
   
 Team members:  
 =====================================
@@ -12,6 +12,11 @@ Team members:
 Programming language:  
 =====================================
 Java  
+* Java programs can be run on any platform.
+* Java programming is object-oriented programming language.
+* Java is not tied to a specific machine or operating system architecture.
+* Java programs can be transferred over world wide web (e.g applets)
+* Java encourages error-free programming by being strictly typed and performing run-time checks.
   
 Links:  
 =====================================
@@ -33,6 +38,5 @@ Things to do this week:
 3. Make sure we can check progress directly on our phones
 
 Days we can meet: Thursday, November 17th; Monday, November 21st;    
-
 
 
